@@ -1,0 +1,114 @@
+[
+    {
+        "name": "R1",
+        "symbol": "RES-US",
+        "footprint": "R_0805",
+        "type": "Resistor",
+        "resistance": "10k",
+        "tolerance": "5%"
+    },
+    {
+        "name": "R2",
+        "symbol": "RES-US",
+        "footprint": "R_0603",
+        "type": "Resistor",
+        "resistance": "1.2k",
+        "tolerance": "1%"
+    },
+    {
+        "name": "C1",
+        "symbol": "CAP-US",
+        "footprint": "C_0805",
+        "type": "Capacitor",
+        "capacitance": "100nF",
+        "voltage_rating": "50V"
+    },
+    {
+        "name": "C2",
+        "symbol": "CAP-POL-US",
+        "footprint": "CP_Elec_5x5.8",
+        "type": "Capacitor",
+        "capacitance": "10uF",
+        "voltage_rating": "16V"
+    },
+    {
+        "name": "Q1",
+        "symbol": "NPN-BCE",
+        "footprint": "TO-92",
+        "type": "Transistor",
+        "transistor_type": "NPN",
+        "max_power": "625mW",
+        "hfe": "100-300"
+    },
+    {
+        "name": "Q2",
+        "symbol": "MOSFET-N",
+        "footprint": "TO-220",
+        "type": "FET",
+        "fet_type": "N-Channel",
+        "vgs_th": "4V",
+        "rds_on": "0.085Ohm"
+    },
+    {
+        "name": "U1",
+        "symbol": "OPAMP",
+        "footprint": "DIP-8",
+        "type": "IC",
+        "pin_count": 8,
+        "description": "General Purpose Op-Amp"
+    },
+    {
+        "name": "D1",
+        "symbol": "LED",
+        "footprint": "LED_0805",
+        "type": "LED",
+        "color": "Red",
+        "forward_voltage": "2.1V",
+        "forward_current": "20mA"
+    },
+    {
+        "name": "D2",
+        "symbol": "DIODE",
+        "footprint": "D_SOD-123",
+        "type": "Diode",
+        "diode_type": "Schottky",
+        "reverse_voltage": "40V",
+        "forward_current": "1A"
+    },
+    {
+        "name": "RV1",
+        "symbol": "POT",
+        "footprint": "POT_TRIM_3296W",
+        "type": "Potentiometer",
+        "max_resistance": "10k",
+        "taper": "Linear"
+    },
+    {
+        "name": "ENC1",
+        "symbol": "ENCODER",
+        "footprint": "ENCODER_EC11",
+        "type": "Encoder",
+        "encoder_type": "Incremental",
+        "resolution": "24PPR"
+    },
+    {
+        "name": "U2",
+        "symbol": "MCU_ATMega328",
+        "footprint": "TQFP-32",
+        "type": "MCU",
+        "pin_count": 32,
+        "description": "8-bit AVR Microcontroller",
+        "core": "AVR",
+        "flash_memory": "32KB",
+        "ram": "2KB"
+    },
+    {
+        "name": "L1",
+        "symbol": "INDUCTOR",
+        "footprint": "L_0805",
+        "type": "Inductor",
+        "inductance": "10uH",
+        "max_current": "300mA",
+        "tolerance": "10%"
+    }
+]

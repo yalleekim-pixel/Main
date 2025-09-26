@@ -1,0 +1,24 @@
+{
+    "components": [
+        {
+            "name": "R1",
+            "symbol": "RES-US",
+            "footprint": "R_0805",
+            "type": "Resistor",
+            "resistance": "10k",
+            "tolerance": "5%",
+            "instance_name": "R_LED"
+        },
+        {
+            "name": "D1",
+            "symbol": "LED",
+            "footprint": "LED_0805",
+            "type": "LED",
+            "color": "Red",
+            "forward_voltage": "2.1V",
+            "forward_current": "20mA",
+            "instance_name": "LED1"
+        }
+    ],
+    "nets": []
+}
